@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "harem-prod",
+      "runtimeExecutable": "yarn",
+      "runtimeArgs": ["start", "-p", "3100"],
+      "port": 3100
+    }
+  ]
+}

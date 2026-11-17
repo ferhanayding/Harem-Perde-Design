@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "title": "Harem Pərdə — Bakıda pərdə və tekstil atelyesi",
+    "description": "2004-cü ildən Bakıda: evlər, otellər və dövlət binaları üçün sifarişlə pərdə — parça seçimi, ölçü, tikiş və quraşdırma."
+  },
+  "nav": {
+    "projects": "Layihələr",
+    "collection": "Kolleksiya",
+    "about": "Haqqımızda",
+    "contact": "Əlaqə",
+    "menu": "Menyu",
+    "close": "Bağla",
+    "language": "Dil",
+    "skip": "Məzmuna keçin"
+  },
+  "hero": {
+    "eyebrow": "Bakı · 2004-cü ildən",
+    "title": "Məkana xarakter verən pərdələr",
+    "text": "Parça seçimindən quraşdırmaya qədər — evlər, otellər və ictimai binalar üçün sifarişlə hazırlanan pərdə həlləri.",
+    "primary": "Layihələrə baxın",
+    "secondary": "Bizimlə əlaqə"
+  },
+  "intro": {
+    "label": "Atelye",
+    "statement": "Yaxşı pərdə otağı tamamlayır — işığı yumşaldır, səsi udur, məkanı isti edir. 20 ildən artıqdır ki, hər pərdəni aid olduğu məkan üçün seçir, öz atelyemizdə tikir və quraşdırırıq.",
+    "stats": {
+      "year": "Təsis ili",
+      "projects": "Referans layihə",
+      "countries": "Ölkədə layihə"
+    }
+  },
+  "projects": {
+    "label": "Seçilmiş layihələr",
+    "title": "Otellərdən dövlət binalarına qədər",
+    "text": "Hər layihədə parçanı, rəngi və tikiş texnikasını interyerin xarakterinə görə seçirik.",
+    "featured": "Seçilmiş layihə",
+    "featureText": "Harem Pərdə ailəsi olaraq Meysari Grand Hotel & Spa layihəsinin bir hissəsi olmaqdan qürur duyuruq. Kompleksin açılışında iştirak edən Prezident İlham Əliyevə və birinci xanım Mehriban Əliyevaya təşəkkür edir, ölkəmizin turizm və xidmət sektorunun inkişafına töhfə verən bu layihəyə uğurlar arzulayırıq.",
+    "photos": "foto",
+    "view": "Qalereyanı açın",
+    "play": "Videonu izləyin",
+    "all": "Bütün referanslar"
+  },
+  "collection": {
+    "label": "Kolleksiya",
+    "title": "Parçalar, toxumalar, naxışlar",
+    "text": "Klassik naxışlardan müasir toxumalara qədər geniş parça seçimi. Ən doğru seçim üçün parçaları mağazamızda yaxından görüb toxunmağı tövsiyə edirik.",
+    "cta": "Mağazamıza gəlin",
+    "prev": "Əvvəlki parçalar",
+    "next": "Növbəti parçalar"
+  },
+  "references": {
+    "label": "Referanslar",
+    "title": "Referans layihələrimiz",
+    "text": "Dövlət qurumları, muzeylər, otellər və şirkətlər üçün həyata keçirdiyimiz layihələrdən bəziləri.",
+    "categories": {
+      "gov": "Rəsmi və ictimai binalar",
+      "museums": "Heydər Əliyev muzeyləri və mərkəzləri",
+      "culture": "Mədəni və sosial obyektlər",
+      "hospitality": "Otellər və restoranlar",
+      "corporate": "Şirkətlər və iş mərkəzləri"
+    }
+  },
+  "about": {
+    "label": "Haqqımızda",
+    "title": "2004-cü ildən bəri Bakıda",
+    "lead": "Harem Pərdə 2004-cü ildə Azərbaycanda yaradılıb. Məqsədimiz sadədir: keyfiyyətli parçanı diqqətli tikişlə birləşdirib yaşadığınız və işlədiyiniz məkanları gözəlləşdirmək.",
+    "body": "Yalnız evlər üçün deyil, otellər və dövlət qurumları kimi böyük layihələr üçün də işləyirik. Dərzilərimiz, ustalarımız və dizaynerlərimiz hər layihəni ilk ölçüdən quraşdırmaya qədər şəxsən idarə edir. Müştəri məmnuniyyəti və işçilik keyfiyyəti bizim üçün hər şeydən öndədir.",
+    "caption": "Bakıdakı mağazamız"
+  },
+  "process": {
+    "label": "Necə işləyirik",
+    "title": "Dörd addımda hazır pərdə",
+    "steps": [
+      {
+        "title": "Seçim",
+        "text": "Mağazamıza gəlir, parçaları yaxından görüb bəyəndiyinizi seçirsiniz."
+      },
+      {
+        "title": "Ölçü",
+        "text": "Ustalarımız məkanınızda ölçü götürür və seçimin interyerə uyğunluğunu yoxlayır."
+      },
+      {
+        "title": "Tikiş",
+        "text": "Sifarişiniz atelyemizdə seçdiyiniz model və detallarla hazırlanır."
+      },
+      {
+        "title": "Quraşdırma",
+        "text": "Hazır pərdələr sizə uyğun gündə quraşdırılır."
+      }
+    ]
+  },
+  "contact": {
+    "label": "Əlaqə",
+    "title": "Layihənizi birlikdə planlaşdıraq",
+    "text": "Mağazamıza gəlin və ya bizə yazın — ölçü, parça və büdcə barədə sizə məsləhət verək.",
+    "whatsapp": "WhatsApp ilə yazın",
+    "call": "Zəng edin",
+    "map": "Xəritədə açın",
+    "addressLabel": "Ünvan",
+    "phoneLabel": "Telefon",
+    "followLabel": "Bizi izləyin",
+    "address": "Akademik Həsən Əliyev küçəsi 26, Bakı, Azərbaycan"
+  },
+  "footer": {
+    "rights": "Bütün hüquqlar qorunur.",
+    "top": "Yuxarı qayıdın"
+  },
+  "lightbox": {
+    "close": "Bağla",
+    "prev": "Əvvəlki",
+    "next": "Növbəti"
+  },
+  "connect": {
+    "subtitle": "Pərdə və tekstil atelyesi · Bakı",
+    "site": "Sayta keçin"
+  },
+  "notFound": {
+    "title": "Axtardığınız səhifə tapılmadı",
+    "home": "Ana səhifəyə qayıdın"
+  }
+}

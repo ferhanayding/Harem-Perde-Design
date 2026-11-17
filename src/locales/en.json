@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "title": "Harem Pərdə — Bespoke curtains & textiles in Baku",
+    "description": "In Baku since 2004: made-to-measure curtains for homes, hotels and public buildings — fabric selection, measuring, tailoring and installation."
+  },
+  "nav": {
+    "projects": "Projects",
+    "collection": "Collection",
+    "about": "About",
+    "contact": "Contact",
+    "menu": "Menu",
+    "close": "Close",
+    "language": "Language",
+    "skip": "Skip to content"
+  },
+  "hero": {
+    "eyebrow": "Baku · Since 2004",
+    "title": "Curtains that give a room its character",
+    "text": "From fabric selection to installation — made-to-measure curtains for homes, hotels and public buildings.",
+    "primary": "View projects",
+    "secondary": "Get in touch"
+  },
+  "intro": {
+    "label": "Atelier",
+    "statement": "A good curtain completes a room — it softens the light, quiets the sound and makes a space feel warm. For over twenty years we have chosen every curtain for the space it belongs to, tailored it in our own atelier and installed it.",
+    "stats": {
+      "year": "Founded",
+      "projects": "Reference projects",
+      "countries": "Countries"
+    }
+  },
+  "projects": {
+    "label": "Selected projects",
+    "title": "From hotels to state buildings",
+    "text": "On every project we choose the fabric, colour and tailoring technique to suit the character of the interior.",
+    "featured": "Featured project",
+    "featureText": "As the Harem Pərdə family, we are proud to have been part of the Meysari Grand Hotel & Spa project. We thank President Ilham Aliyev and First Lady Mehriban Aliyeva for attending the opening of the complex, and wish every success to a project that contributes to the growth of our country's tourism and hospitality sector.",
+    "photos": "photos",
+    "view": "Open gallery",
+    "play": "Watch the video",
+    "all": "All references"
+  },
+  "collection": {
+    "label": "Collection",
+    "title": "Fabrics, textures, patterns",
+    "text": "A wide range of fabrics, from classic patterns to contemporary weaves. To choose well, we recommend seeing and touching them in person at our store.",
+    "cta": "Visit our store",
+    "prev": "Previous fabrics",
+    "next": "Next fabrics"
+  },
+  "references": {
+    "label": "References",
+    "title": "Our reference projects",
+    "text": "A selection of projects completed for state institutions, museums, hotels and companies.",
+    "categories": {
+      "gov": "Official and public buildings",
+      "museums": "Heydar Aliyev museums and centres",
+      "culture": "Cultural and social venues",
+      "hospitality": "Hotels and restaurants",
+      "corporate": "Companies and business centres"
+    }
+  },
+  "about": {
+    "label": "About",
+    "title": "In Baku since 2004",
+    "lead": "Harem Pərdə was founded in Azerbaijan in 2004. Our aim is simple: to pair quality fabric with careful tailoring and make the places where you live and work more beautiful.",
+    "body": "We work not only on homes but also on large projects such as hotels and government institutions. Our tailors, craftsmen and designers look after every project personally, from the first measurement to the final installation. Customer satisfaction and quality workmanship come first.",
+    "caption": "Our store in Baku"
+  },
+  "process": {
+    "label": "How we work",
+    "title": "Four steps to finished curtains",
+    "steps": [
+      {
+        "title": "Selection",
+        "text": "Visit our store, see the fabrics up close and choose the ones you like."
+      },
+      {
+        "title": "Measuring",
+        "text": "Our craftsmen measure your space and check that your selection suits the interior."
+      },
+      {
+        "title": "Tailoring",
+        "text": "Your order is made in our atelier with the model and details you have chosen."
+      },
+      {
+        "title": "Installation",
+        "text": "The finished curtains are installed on a day that suits you."
+      }
+    ]
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Let's plan your project together",
+    "text": "Visit our store or send us a message — we'll advise you on measurements, fabrics and budget.",
+    "whatsapp": "Message on WhatsApp",
+    "call": "Call us",
+    "map": "Open in Maps",
+    "addressLabel": "Address",
+    "phoneLabel": "Phone",
+    "followLabel": "Follow us",
+    "address": "26 Akademik Hasan Aliyev St, Baku, Azerbaijan"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "top": "Back to top"
+  },
+  "lightbox": {
+    "close": "Close",
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "connect": {
+    "subtitle": "Curtain & textile atelier · Baku",
+    "site": "Visit the website"
+  },
+  "notFound": {
+    "title": "The page you are looking for could not be found",
+    "home": "Back to the homepage"
+  }
+}

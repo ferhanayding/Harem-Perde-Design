@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "title": "Harem Pərdə — Bakü'de ölçüye özel perde ve tekstil",
+    "description": "2004'ten beri Bakü'de: evler, oteller ve kamu binaları için ölçüye özel perde — kumaş seçimi, ölçü, dikim ve montaj."
+  },
+  "nav": {
+    "projects": "Projeler",
+    "collection": "Koleksiyon",
+    "about": "Hakkımızda",
+    "contact": "İletişim",
+    "menu": "Menü",
+    "close": "Kapat",
+    "language": "Dil",
+    "skip": "İçeriğe geç"
+  },
+  "hero": {
+    "eyebrow": "Bakü · 2004'ten beri",
+    "title": "Mekâna karakter katan perdeler",
+    "text": "Kumaş seçiminden montaja kadar — evler, oteller ve kamu binaları için ölçüye özel perde çözümleri.",
+    "primary": "Projeleri inceleyin",
+    "secondary": "Bize ulaşın"
+  },
+  "intro": {
+    "label": "Atölye",
+    "statement": "İyi bir perde odayı tamamlar: ışığı yumuşatır, sesi emer ve mekânı sıcak kılar. Yirmi yılı aşkın süredir her perdeyi ait olduğu mekâna göre seçiyor, kendi atölyemizde dikiyor ve monte ediyoruz.",
+    "stats": {
+      "year": "Kuruluş yılı",
+      "projects": "Referans proje",
+      "countries": "Ülkede proje"
+    }
+  },
+  "projects": {
+    "label": "Seçili projeler",
+    "title": "Otellerden devlet binalarına",
+    "text": "Her projede kumaşı, rengi ve dikim tekniğini iç mekânın karakterine göre seçiyoruz.",
+    "featured": "Öne çıkan proje",
+    "featureText": "Harem Pərdə ailesi olarak Meysari Grand Hotel & Spa projesinin bir parçası olmaktan gurur duyuyoruz. Kompleksin açılışına katılan Cumhurbaşkanı İlham Aliyev'e ve Birinci Hanım Mehriban Aliyeva'ya teşekkür eder, ülkemizin turizm ve hizmet sektörünün gelişimine katkı sağlayan bu projeye başarılar dileriz.",
+    "photos": "fotoğraf",
+    "view": "Galeriyi açın",
+    "play": "Videoyu izleyin",
+    "all": "Tüm referanslar"
+  },
+  "collection": {
+    "label": "Koleksiyon",
+    "title": "Kumaşlar, dokular, desenler",
+    "text": "Klasik desenlerden modern dokulara geniş bir kumaş seçkisi. Doğru seçim için kumaşları mağazamızda yakından görüp dokunmanızı öneririz.",
+    "cta": "Mağazamıza uğrayın",
+    "prev": "Önceki kumaşlar",
+    "next": "Sonraki kumaşlar"
+  },
+  "references": {
+    "label": "Referanslar",
+    "title": "Referans projelerimiz",
+    "text": "Devlet kurumları, müzeler, oteller ve şirketler için tamamladığımız projelerden bazıları.",
+    "categories": {
+      "gov": "Resmî ve kamu binaları",
+      "museums": "Haydar Aliyev müzeleri ve merkezleri",
+      "culture": "Kültürel ve sosyal tesisler",
+      "hospitality": "Oteller ve restoranlar",
+      "corporate": "Şirketler ve iş merkezleri"
+    }
+  },
+  "about": {
+    "label": "Hakkımızda",
+    "title": "2004'ten beri Bakü'de",
+    "lead": "Harem Pərdə, 2004 yılında Azerbaycan'da kuruldu. Amacımız basit: kaliteli kumaşı özenli dikimle buluşturarak yaşadığınız ve çalıştığınız mekânları güzelleştirmek.",
+    "body": "Sadece evler için değil, oteller ve devlet kurumları gibi büyük projeler için de çalışıyoruz. Terzilerimiz, ustalarımız ve tasarımcılarımız her projeyi ilk ölçüden montaja kadar bizzat yürütür. Müşteri memnuniyeti ve işçilik kalitesi bizim için her şeyden önce gelir.",
+    "caption": "Bakü'deki mağazamız"
+  },
+  "process": {
+    "label": "Nasıl çalışıyoruz",
+    "title": "Dört adımda hazır perde",
+    "steps": [
+      {
+        "title": "Seçim",
+        "text": "Mağazamıza gelir, kumaşları yakından görüp beğendiklerinizi seçersiniz."
+      },
+      {
+        "title": "Ölçü",
+        "text": "Ustalarımız mekânınızda ölçü alır ve seçiminizin iç mekâna uyumunu kontrol eder."
+      },
+      {
+        "title": "Dikim",
+        "text": "Siparişiniz atölyemizde seçtiğiniz model ve detaylarla hazırlanır."
+      },
+      {
+        "title": "Montaj",
+        "text": "Hazır perdeler size uygun bir günde monte edilir."
+      }
+    ]
+  },
+  "contact": {
+    "label": "İletişim",
+    "title": "Projenizi birlikte planlayalım",
+    "text": "Mağazamıza uğrayın ya da bize yazın — ölçü, kumaş ve bütçe konusunda size yardımcı olalım.",
+    "whatsapp": "WhatsApp'tan yazın",
+    "call": "Bizi arayın",
+    "map": "Haritada açın",
+    "addressLabel": "Adres",
+    "phoneLabel": "Telefon",
+    "followLabel": "Bizi takip edin",
+    "address": "Akademik Hasan Aliyev Caddesi 26, Bakü, Azerbaycan"
+  },
+  "footer": {
+    "rights": "Tüm hakları saklıdır.",
+    "top": "Başa dön"
+  },
+  "lightbox": {
+    "close": "Kapat",
+    "prev": "Önceki",
+    "next": "Sonraki"
+  },
+  "connect": {
+    "subtitle": "Perde ve tekstil atölyesi · Bakü",
+    "site": "Siteye gidin"
+  },
+  "notFound": {
+    "title": "Aradığınız sayfa bulunamadı",
+    "home": "Ana sayfaya dönün"
+  }
+}
