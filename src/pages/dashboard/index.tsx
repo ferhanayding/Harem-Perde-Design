@@ -76,9 +76,11 @@ const Prices = ({ user, catalog }: InferGetServerSidePropsType<typeof getServerS
     return new Map(
       catalog.rows.map((r) => {
         const kindName = r.kind ? t.kinds[r.kind] : "";
-        const words = [names.get(r.supplierId), r.code, r.name, kindName, r.composition, r.features, r.widthCm ?? ""];
-        words.push(...Object.values(r.extra));
-        return [r.id, fold(words.join(" "))];
+        const product = fold(`${r.name} ${r.code}`);
+        const company = `${product} ${fold(names.get(r.supplierId) ?? "")}`;
+        const details = [kindName, r.composition, r.features, r.widthCm ?? "", ...Object.values(r.extra)];
+        // " fancy": so that a search can ask for the beginning of a word.
+        return [r.id, { product: ` ${product}`, company: ` ${company}`, all: ` ${company} ${fold(details.join(" "))}` }];
       })
     );
   }, [catalog, t]);
@@ -100,10 +102,19 @@ const Prices = ({ user, catalog }: InferGetServerSidePropsType<typeof getServerS
 
   const deferredSearch = useDeferredValue(search);
   const visible = useMemo(() => {
-    const words = fold(deferredSearch).split(/\s+/).filter(Boolean);
-    const found = scope.filter(
-      (row) => (!kind || row.kind === kind) && words.every((word) => index.get(row.id)!.includes(word))
-    );
+    const typed = fold(deferredSearch).trim().replace(/\s+/g, " ");
+    const words = typed.split(" ").filter(Boolean);
+    const kindRows = kind ? scope.filter((row) => row.kind === kind) : scope;
+    const matching = (where: "product" | "company" | "all", before: string) =>
+      kindRows.filter((row) => words.every((word) => index.get(row.id)![where].includes(before + word)));
+    // "fancy" means the product called FANCY, not every fabric with fancy yarn in it: the composition and the like
+    // are searched only when no product and no company has such a name.
+    const found = !words.length
+      ? [...kindRows]
+      : ([["product", " "], ["product", ""], ["company", " "], ["company", ""], ["all", " "], ["all", ""]] as const).reduce<Row[]>(
+          (rows, [where, before]) => (rows.length ? rows : matching(where, before)),
+          []
+        );
     // "All products" reads as one alphabetical list; a company's table keeps the order of its own price list.
     const by = sort ?? (company ? null : { key: "name" as const, down: false });
     if (!by) return found;
@@ -111,7 +122,9 @@ const Prices = ({ user, catalog }: InferGetServerSidePropsType<typeof getServerS
     const { compare } = new Intl.Collator("tr", { numeric: true });
     return found.sort((a, b) => {
       if (by.key !== "sale") {
-        // Names come before bare code numbers.
+        // What begins with the typed text first, names before bare code numbers.
+        const begins = typed && !sort ? Number(!fold(a.name).startsWith(typed)) - Number(!fold(b.name).startsWith(typed)) : 0;
+        if (begins) return begins;
         const digits = Number(/^\d/.test(a[by.key])) - Number(/^\d/.test(b[by.key]));
         return way * (digits || compare(a[by.key], b[by.key]));
       }
