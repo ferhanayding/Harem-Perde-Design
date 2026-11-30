@@ -9,15 +9,23 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "user": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/user.mts",
+    "import:lists": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-lists.mts",
+    "seed:dev": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed-dev.mts"
   },
   "dependencies": {
     "next": "16.4.6",
+    "pg": "8.23.1",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "read-excel-file": "9.3.20",
+    "unpdf": "2.2.3"
   },
   "devDependencies": {
+    "@electric-sql/pglite": "0.6.1",
     "@types/node": "24.19.2",
+    "@types/pg": "8.23.1",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
     "autoprefixer": "10.6.2",

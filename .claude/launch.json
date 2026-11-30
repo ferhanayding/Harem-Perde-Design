@@ -4,8 +4,22 @@
     {
       "name": "harem-prod",
       "runtimeExecutable": "yarn",
-      "runtimeArgs": ["start", "-p", "3100"],
+      "runtimeArgs": [
+        "start",
+        "-p",
+        "3100"
+      ],
       "port": 3100
+    },
+    {
+      "name": "harem-dev",
+      "runtimeExecutable": "yarn",
+      "runtimeArgs": [
+        "dev",
+        "-p",
+        "3101"
+      ],
+      "port": 3101
     }
   ]
 }

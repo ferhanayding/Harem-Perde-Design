@@ -10,9 +10,10 @@ const pad = (n: number) => String(n).padStart(2, "0");
 
 export default function Projects() {
   const { t, lang } = useI18n();
-  const [open, setOpen] = useState<Project | null>(null);
+  const [open, setOpen] = useState<{ project: Project; start: number } | null>(null);
   const [playVideo, setPlayVideo] = useState(false);
   const [featured, ...rest] = projects;
+  const { highlight } = featured;
 
   return (
     <section id="projects" aria-labelledby="projects-title" className="bg-linen">
@@ -62,7 +63,7 @@ export default function Projects() {
             <p className="mt-8 text-[15px] leading-relaxed text-ink/75">{t.projects.featureText}</p>
             <button
               type="button"
-              onClick={() => setOpen(featured)}
+              onClick={() => setOpen({ project: featured, start: 0 })}
               className="label link-line mt-10 self-start md:mt-auto"
             >
               {t.projects.view} · {featured.photos.length} {t.projects.photos}
@@ -70,11 +71,52 @@ export default function Projects() {
           </div>
         </article>
 
+        {/* Photos of the featured project: one large, the rest in a grid */}
+        {highlight !== undefined && (
+          <figure className="mt-10 md:mt-12" data-reveal>
+            <button
+              type="button"
+              onClick={() => setOpen({ project: featured, start: highlight })}
+              className="group relative block aspect-[1206/632] w-full overflow-hidden bg-sand"
+            >
+              <Image
+                src={featured.photos[highlight].src}
+                alt={t.projects.opening}
+                fill
+                sizes="(min-width: 1440px) 1330px, 100vw"
+                className="object-cover object-bottom transition-transform duration-[1400ms] ease-soft group-hover:scale-[1.02]"
+              />
+            </button>
+            <figcaption className="mt-4 text-[15px] text-ink/70">{t.projects.opening}</figcaption>
+          </figure>
+        )}
+        <ul className="mt-6 grid grid-cols-2 gap-3 md:mt-8 md:grid-cols-3 md:gap-5">
+          {featured.photos.map((photo, i) =>
+            i === 0 || i === highlight ? null : (
+              <li key={photo.src} data-reveal>
+                <button
+                  type="button"
+                  onClick={() => setOpen({ project: featured, start: i })}
+                  className="group relative block aspect-[4/5] w-full overflow-hidden bg-sand"
+                >
+                  <Image
+                    src={photo.src}
+                    alt={`${featured.name} — ${i + 1}`}
+                    fill
+                    sizes="(min-width: 768px) 31vw, 50vw"
+                    className="object-cover transition-transform duration-[1400ms] ease-soft group-hover:scale-[1.04]"
+                  />
+                </button>
+              </li>
+            )
+          )}
+        </ul>
+
         {/* Other projects — staggered two-column grid */}
         <ul className="mt-24 grid gap-x-10 gap-y-16 md:mt-36 md:grid-cols-2 lg:gap-x-16">
           {rest.map((project, i) => (
             <li key={project.slug} className={i % 2 === 1 ? "md:mt-32" : ""} data-reveal>
-              <button type="button" onClick={() => setOpen(project)} className="group block w-full text-left">
+              <button type="button" onClick={() => setOpen({ project, start: 0 })} className="group block w-full text-left">
                 <span className="relative block aspect-[5/4] overflow-hidden bg-sand">
                   <Image
                     src={project.photos[0].src}
@@ -103,8 +145,9 @@ export default function Projects() {
 
       {open && (
         <Lightbox
-          photos={open.photos}
-          title={`${open.name} — ${open.location[lang]}`}
+          photos={open.project.photos}
+          start={open.start}
+          title={`${open.project.name} — ${open.project.location[lang]}`}
           onClose={() => setOpen(null)}
         />
       )}

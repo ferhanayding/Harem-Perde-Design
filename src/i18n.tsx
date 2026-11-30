@@ -9,20 +9,18 @@ export type Lang = (typeof LANGS)[number];
 export type Dict = typeof az;
 
 const dictionaries: Record<Lang, Dict> = { az, en, ru, tr };
-const STORAGE_KEY = "language";
+// Not "language": that key also holds languages chosen in the dashboard by earlier versions.
+const STORAGE_KEY = "site-language";
 const DEFAULT_LANG: Lang = "az";
 
 const isLang = (value: unknown): value is Lang => LANGS.includes(value as Lang);
 
-function detectLang(): Lang {
+/** The shop is in Azerbaijan: the site opens in Azerbaijani, whatever the browser's language, until someone picks another. */
+function savedLang(): Lang {
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
     if (isLang(saved)) return saved;
   } catch {}
-  for (const tag of navigator.languages ?? [navigator.language]) {
-    const code = tag?.slice(0, 2).toLowerCase();
-    if (isLang(code)) return code;
-  }
   return DEFAULT_LANG;
 }
 
@@ -34,7 +32,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
   const [lang, setLangState] = useState<Lang>(DEFAULT_LANG);
 
   useEffect(() => {
-    setLangState(detectLang());
+    setLangState(savedLang());
   }, []);
 
   useEffect(() => {

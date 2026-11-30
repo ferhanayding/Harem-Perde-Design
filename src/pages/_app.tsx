@@ -1,6 +1,6 @@
 import type { AppProps } from "next/app";
 import type { NextPage } from "next";
-import { Cormorant_Garamond, Jost } from "next/font/google";
+import { Cormorant_Garamond, Mulish } from "next/font/google";
 import { I18nProvider } from "@/i18n";
 import Layout from "@/components/Layout";
 import "@/styles/globals.css";
@@ -11,7 +11,8 @@ const serif = Cormorant_Garamond({
   display: "swap",
 });
 
-const sans = Jost({
+// The site is in Azerbaijani first: a typeface without "ə" (Jost, Outfit, Rubik ...) does not work here.
+const sans = Mulish({
   subsets: ["latin", "latin-ext", "cyrillic"],
   display: "swap",
 });

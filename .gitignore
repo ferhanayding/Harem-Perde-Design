@@ -27,6 +27,12 @@ yarn-error.log*
 # local env files
 .env*.local
 
+# embedded development database
+/.data
+
+# local test accounts
+/scripts/dev-users.json
+
 # vercel
 .vercel
 

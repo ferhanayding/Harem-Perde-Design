@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Harem Pərdə — Bakıda pərdə və tekstil atelyesi",
-    "description": "2004-cü ildən Bakıda: evlər, otellər və dövlət binaları üçün sifarişlə pərdə — parça seçimi, ölçü, tikiş və quraşdırma."
+    "description": "2004-cü ildən Bakıda: evlər, otellər və dövlət binaları üçün fərdi ölçüdə pərdələr — parça seçimi, ölçü, tikiş və quraşdırma."
   },
   "nav": {
     "projects": "Layihələr",
@@ -11,51 +11,53 @@
     "menu": "Menyu",
     "close": "Bağla",
     "language": "Dil",
+    "panel": "Qiymət paneli",
     "skip": "Məzmuna keçin"
   },
   "hero": {
     "eyebrow": "Bakı · 2004-cü ildən",
-    "title": "Məkana xarakter verən pərdələr",
-    "text": "Parça seçimindən quraşdırmaya qədər — evlər, otellər və ictimai binalar üçün sifarişlə hazırlanan pərdə həlləri.",
+    "title": "Məkana xarakter qatan pərdələr",
+    "text": "Parça seçimindən quraşdırmaya qədər — evlər, otellər və ictimai binalar üçün ölçüyə uyğun hazırlanan pərdələr.",
     "primary": "Layihələrə baxın",
-    "secondary": "Bizimlə əlaqə"
+    "secondary": "Bizimlə əlaqə saxlayın"
   },
   "intro": {
     "label": "Atelye",
-    "statement": "Yaxşı pərdə otağı tamamlayır — işığı yumşaldır, səsi udur, məkanı isti edir. 20 ildən artıqdır ki, hər pərdəni aid olduğu məkan üçün seçir, öz atelyemizdə tikir və quraşdırırıq.",
+    "statement": "Yaxşı pərdə otağı tamamlayır: işığı yumşaldır, səsi azaldır, məkana istilik qatır. İyirmi ildən çoxdur ki, hər pərdəni aid olduğu məkana uyğun seçir, öz atelyemizdə tikir və quraşdırırıq.",
     "stats": {
       "year": "Təsis ili",
-      "projects": "Referans layihə",
+      "projects": "Tamamlanmış layihə",
       "countries": "Ölkədə layihə"
     }
   },
   "projects": {
     "label": "Seçilmiş layihələr",
-    "title": "Otellərdən dövlət binalarına qədər",
+    "title": "Otellərdən dövlət binalarınadək",
     "text": "Hər layihədə parçanı, rəngi və tikiş texnikasını interyerin xarakterinə görə seçirik.",
     "featured": "Seçilmiş layihə",
-    "featureText": "Harem Pərdə ailəsi olaraq Meysari Grand Hotel & Spa layihəsinin bir hissəsi olmaqdan qürur duyuruq. Kompleksin açılışında iştirak edən Prezident İlham Əliyevə və birinci xanım Mehriban Əliyevaya təşəkkür edir, ölkəmizin turizm və xidmət sektorunun inkişafına töhfə verən bu layihəyə uğurlar arzulayırıq.",
+    "featureText": "Harem Pərdə ailəsi olaraq Meysari Grand Hotel & Spa layihəsində iştirak etməkdən qürur duyuruq. Kompleksin açılışında iştirak edən Prezident İlham Əliyevə və birinci xanım Mehriban Əliyevaya təşəkkür edir, ölkəmizin turizm və xidmət sektorunun inkişafına töhfə verən bu layihəyə uğurlar diləyirik.",
+    "opening": "Meysari Grand Hotel & Spa kompleksinin açılış mərasimi, Şamaxı",
     "photos": "foto",
     "view": "Qalereyanı açın",
     "play": "Videonu izləyin",
-    "all": "Bütün referanslar"
+    "all": "Bütün layihələrimiz"
   },
   "collection": {
     "label": "Kolleksiya",
     "title": "Parçalar, toxumalar, naxışlar",
-    "text": "Klassik naxışlardan müasir toxumalara qədər geniş parça seçimi. Ən doğru seçim üçün parçaları mağazamızda yaxından görüb toxunmağı tövsiyə edirik.",
+    "text": "Klassik naxışlardan müasir toxumalara qədər geniş parça seçimi. Düzgün seçim etmək üçün mağazamıza gəlib parçaları yaxından görməyi və onlara toxunmağı tövsiyə edirik.",
     "cta": "Mağazamıza gəlin",
     "prev": "Əvvəlki parçalar",
     "next": "Növbəti parçalar"
   },
   "references": {
-    "label": "Referanslar",
-    "title": "Referans layihələrimiz",
-    "text": "Dövlət qurumları, muzeylər, otellər və şirkətlər üçün həyata keçirdiyimiz layihələrdən bəziləri.",
+    "label": "İşlərimiz",
+    "title": "Həyata keçirdiyimiz layihələr",
+    "text": "Dövlət qurumları, muzeylər, otellər və şirkətlər üçün gördüyümüz işlərdən bəziləri.",
     "categories": {
       "gov": "Rəsmi və ictimai binalar",
       "museums": "Heydər Əliyev muzeyləri və mərkəzləri",
-      "culture": "Mədəni və sosial obyektlər",
+      "culture": "Mədəniyyət və sosial obyektlər",
       "hospitality": "Otellər və restoranlar",
       "corporate": "Şirkətlər və iş mərkəzləri"
     }
@@ -63,8 +65,8 @@
   "about": {
     "label": "Haqqımızda",
     "title": "2004-cü ildən bəri Bakıda",
-    "lead": "Harem Pərdə 2004-cü ildə Azərbaycanda yaradılıb. Məqsədimiz sadədir: keyfiyyətli parçanı diqqətli tikişlə birləşdirib yaşadığınız və işlədiyiniz məkanları gözəlləşdirmək.",
-    "body": "Yalnız evlər üçün deyil, otellər və dövlət qurumları kimi böyük layihələr üçün də işləyirik. Dərzilərimiz, ustalarımız və dizaynerlərimiz hər layihəni ilk ölçüdən quraşdırmaya qədər şəxsən idarə edir. Müştəri məmnuniyyəti və işçilik keyfiyyəti bizim üçün hər şeydən öndədir.",
+    "lead": "Harem Pərdə 2004-cü ildə Azərbaycanda yaradılıb. Məqsədimiz sadədir: keyfiyyətli parçanı səliqəli tikişlə birləşdirərək yaşadığınız və işlədiyiniz məkanları gözəlləşdirmək.",
+    "body": "Yalnız evlər üçün deyil, otellər və dövlət qurumları kimi böyük obyektlər üçün də işləyirik. Dərzilərimiz, ustalarımız və dizaynerlərimiz hər layihəni ilk ölçüdən quraşdırmaya qədər özləri aparır. Müştəri məmnuniyyəti və işin keyfiyyəti bizim üçün hər şeydən vacibdir.",
     "caption": "Bakıdakı mağazamız"
   },
   "process": {
@@ -73,29 +75,29 @@
     "steps": [
       {
         "title": "Seçim",
-        "text": "Mağazamıza gəlir, parçaları yaxından görüb bəyəndiyinizi seçirsiniz."
+        "text": "Mağazamıza gəlir, parçalara yaxından baxır və bəyəndiyinizi seçirsiniz."
       },
       {
         "title": "Ölçü",
-        "text": "Ustalarımız məkanınızda ölçü götürür və seçimin interyerə uyğunluğunu yoxlayır."
+        "text": "Ustalarımız yerində ölçü götürür və seçimin interyerə uyğunluğunu yoxlayır."
       },
       {
         "title": "Tikiş",
-        "text": "Sifarişiniz atelyemizdə seçdiyiniz model və detallarla hazırlanır."
+        "text": "Sifarişiniz seçdiyiniz model üzrə atelyemizdə hazırlanır."
       },
       {
         "title": "Quraşdırma",
-        "text": "Hazır pərdələr sizə uyğun gündə quraşdırılır."
+        "text": "Hazır pərdələri sizə uyğun gündə quraşdırırıq."
       }
     ]
   },
   "contact": {
     "label": "Əlaqə",
     "title": "Layihənizi birlikdə planlaşdıraq",
-    "text": "Mağazamıza gəlin və ya bizə yazın — ölçü, parça və büdcə barədə sizə məsləhət verək.",
-    "whatsapp": "WhatsApp ilə yazın",
+    "text": "Mağazamıza gəlin və ya bizə yazın — ölçü, parça və büdcə ilə bağlı sizə kömək edək.",
+    "whatsapp": "WhatsApp-da yazın",
     "call": "Zəng edin",
-    "map": "Xəritədə açın",
+    "map": "Xəritədə baxın",
     "addressLabel": "Ünvan",
     "phoneLabel": "Telefon",
     "followLabel": "Bizi izləyin",
@@ -103,7 +105,7 @@
   },
   "footer": {
     "rights": "Bütün hüquqlar qorunur.",
-    "top": "Yuxarı qayıdın"
+    "top": "Yuxarı qayıt"
   },
   "lightbox": {
     "close": "Bağla",

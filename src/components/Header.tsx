@@ -4,7 +4,7 @@ import { useI18n } from "@/i18n";
 import { site } from "@/data/site";
 import Logo from "./Logo";
 import LangSwitch from "./LangSwitch";
-import { Close, Phone, WhatsApp } from "./Icons";
+import { Close, Dashboard, Phone, WhatsApp } from "./Icons";
 
 export const NAV = ["projects", "collection", "about", "contact"] as const;
 
@@ -62,8 +62,8 @@ export default function Header() {
             <Logo className="h-[18px] w-auto md:h-5" />
           </Link>
 
-          <nav aria-label="Main" className="hidden md:block">
-            <ul className="flex items-center gap-9 lg:gap-12">
+          <nav aria-label="Main" className="hidden lg:block">
+            <ul className="flex items-center gap-9 xl:gap-12">
               {NAV.map((id) => (
                 <li key={id}>
                   <a href={`/#${id}`} className="label nav-line">
@@ -74,24 +74,35 @@ export default function Header() {
             </ul>
           </nav>
 
-          <div className="hidden md:block">
-            <LangSwitch />
+          <div className="flex items-center gap-3 md:gap-5">
+            <div className="hidden lg:block">
+              <LangSwitch />
+            </div>
+            {/* A plain link: the panel is a separate app, and visitors should not preload it. */}
+            <a
+              href="/dashboard"
+              rel="nofollow"
+              aria-label={t.nav.panel}
+              title={t.nav.panel}
+              className="flex h-11 w-11 items-center justify-center border border-current"
+            >
+              <Dashboard size={22} strokeWidth={1.8} />
+            </a>
+            <button
+              ref={menuButton}
+              type="button"
+              className="label -mr-2 flex h-11 items-center gap-3 px-2 lg:hidden"
+              aria-expanded={open}
+              aria-controls="mobile-menu"
+              onClick={() => setOpen(true)}
+            >
+              {t.nav.menu}
+              <span aria-hidden="true" className="flex w-6 flex-col gap-[5px]">
+                <span className="h-px w-full bg-current" />
+                <span className="h-px w-2/3 self-end bg-current" />
+              </span>
+            </button>
           </div>
-
-          <button
-            ref={menuButton}
-            type="button"
-            className="label -mr-2 flex h-11 items-center gap-3 px-2 md:hidden"
-            aria-expanded={open}
-            aria-controls="mobile-menu"
-            onClick={() => setOpen(true)}
-          >
-            {t.nav.menu}
-            <span aria-hidden="true" className="flex w-6 flex-col gap-[5px]">
-              <span className="h-px w-full bg-current" />
-              <span className="h-px w-2/3 self-end bg-current" />
-            </span>
-          </button>
         </div>
       </header>
 
@@ -101,7 +112,7 @@ export default function Header() {
         aria-modal="true"
         aria-label={t.nav.menu}
         inert={!open}
-        className={`fixed inset-0 z-50 flex flex-col bg-ink text-linen transition-[opacity,visibility] duration-500 md:hidden ${
+        className={`fixed inset-0 z-50 flex flex-col bg-ink text-linen transition-[opacity,visibility] duration-500 lg:hidden ${
           open ? "visible opacity-100" : "invisible opacity-0"
         }`}
       >

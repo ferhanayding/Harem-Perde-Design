@@ -37,6 +37,12 @@ export const ArrowUpRight = (p: IconProps) => (
   </Stroke>
 );
 
+export const Dashboard = (p: IconProps) => (
+  <Stroke {...p}>
+    <path d="M4 4h6.5v8H4zM13.5 4H20v5h-6.5zM13.5 12H20v8h-6.5zM4 15h6.5v5H4z" />
+  </Stroke>
+);
+
 export const Close = (p: IconProps) => (
   <Stroke {...p}>
     <path d="M5 5l14 14M19 5 5 19" />

@@ -8,6 +8,8 @@ export type Project = {
   location: Record<Lang, string>;
   /** YouTube video id */
   video?: string;
+  /** Index of the photo shown large under the featured project. */
+  highlight?: number;
   photos: Photo[];
 };
 
@@ -24,6 +26,7 @@ export const projects: Project[] = [
     name: "Meysari Grand Hotel & Spa",
     location: { az: "Şamaxı", en: "Shamakhi", ru: "Шамахы", tr: "Şamahı" },
     video: "uHq-dzFwOdg",
+    highlight: 1,
     photos: P("meysari", [
       [2000, 1500], [1206, 646], [1500, 2000], [1500, 2000],
       [1500, 2000], [2000, 1500], [2000, 1500], [1500, 2000],
